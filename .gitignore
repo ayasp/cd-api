@@ -1,0 +1,18 @@
+# compilación y pruebas
+build/
+.gradle/
+run/
+out/
+*.class
+release/*.jar
+
+
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# third-party jars (REI comes from maven.shedaniel.me)
+libs/
+fabric/libs/
